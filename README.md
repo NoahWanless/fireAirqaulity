@@ -54,10 +54,10 @@ For a more indepth understanding I suggest looking through the various demo note
 
 | Analysis | Image |
 | :--- | :---: | 
-| Particle Path tracing | <img src="./exampleimages/output2.png" alt="Alt text" width="400" /> |
-| Point cloud clustering of particle location after set travel time. | <img src="./exampleimages/output.png" alt="Alt text" width="400" />  |
-| Plot of amount of theoretical particulate matter reaching a station over time| <img src="./exampleimages/output3.png" alt="Alt text" width="400" /> |
-| Particle accumalation over travel time | <img src="./exampleimages/output4.png" alt="Alt text" width="400" /> |
+| Particle Path tracing | <img src="./exampleimages/output2.png" alt="Image not loading" width="400" /> |
+| Point cloud clustering of particle location after set travel time. | <img src="./exampleimages/output.png" alt="Image not loading" width="400" />  |
+| Plot of amount of theoretical particulate matter reaching a station over time| <img src="./exampleimages/output3.png" alt="Image not loading" width="400" /> |
+| Particle accumalation over travel time | <img src="./exampleimages/output4.png" alt="Image not loading" width="400" /> |
 
 </div>
 
